@@ -1,1 +1,3 @@
 # Insurance Policy Administration
+
+This project implements a Clarity contract for insurance policy administrators to handle the complete policy lifecycle. Administrators issue policies with policyholder assignments, coverage amounts, premiums, and term dates. Endorsement processing tracks policy modifications with effective dates and premium adjustments (using int type to handle increases/decreases). The renewal workflow sets up renewal terms then executes the update atomically, modifying both premium and expiration date. Policyholders can self-cancel their policies through principal-based authorization. The contract design separates policy state, endorsement history, and renewal management into distinct maps for clean data architecture.
